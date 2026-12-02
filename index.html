@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>みるメモ プライバシーポリシー</title>
+<style>
+:root { color-scheme: light dark; --bg:#f7f5f0; --card:#fff; --text:#1c1b19; --sub:#6b665e; --line:#e3dfd6; --link:#a8380a; --mark:#ffe58a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#171614; --card:#22201d; --text:#ece9e2; --sub:#aaa49a; --line:#3a3732; --link:#ff9a6b; --mark:#6b5200; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:100%/1.8 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width:46rem; margin:0 auto; padding:2rem 1rem 4rem; overflow-wrap:anywhere; }
+h1 { font-size:min(1.6rem, 5.8vw); line-height:1.4; }
+h2 { font-size:1.2rem; margin-top:2.4rem; border-bottom:1px solid var(--line); padding-bottom:.3rem; }
+h3 { font-size:1.05rem; margin-top:1.6rem; }
+a { color:var(--link); }
+mark { background:var(--mark); color:inherit; }
+table { width:100%; border-collapse:collapse; background:var(--card); }
+th, td { border:1px solid var(--line); padding:.5rem .7rem; text-align:left; vertical-align:top; }
+@media (max-width:36rem) {
+  table, tbody, tr, td { display:block; }
+  table { background:none; }
+  tr { background:var(--card); }
+  thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  tr { border:1px solid var(--line); border-radius:8px; margin-bottom:.8rem; padding:.4rem 0; }
+  td { border:0; padding:.2rem .8rem; }
+  td::before { content:attr(data-label); display:block; font-size:.8rem; color:var(--sub); }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>みるメモ プライバシーポリシー</h1>
+<p>制定日：2026年12月2日</p>
+<p>Yoshiyuki Uematsu(以下「開発者」)は、iPhone・iPad・Macアプリ「みるメモ」(以下「本アプリ」)での利用者の情報の扱いを、次のとおり定めます。</p>
+<p>本アプリは、初回起動時に本ポリシーとYouTube利用規約への同意を確認します。同意するまで、本アプリの機能は利用できません。</p>
+<h2>1. 要点</h2>
+<ul>
+<li>開発者は、利用者の情報を集めるサーバーを持ちません。本アプリに保存した内容が開発者に送られることはありません。</li>
+<li>iPhone・iPad版には、Google AdMobによる広告があります。購入すると非表示にできます。Mac版に広告はありません。</li>
+<li>開発者が組み込んだ解析(アクセス解析など)の仕組みはありません。アカウント登録もありません。</li>
+<li>動画の情報の取得と再生にはYouTubeのサービスを使い、広告の表示にはGoogle AdMobを使うため、その際にYouTube・Google(AdMob)へ通信します。</li>
+</ul>
+<h2>2. YouTube APIサービスの利用</h2>
+<p>本アプリは YouTube API サービス(YouTube IFrame Player API など)を利用しています。本アプリを利用することで、<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>に同意したことになります。Googleによる情報の扱いは、<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご確認ください。</p>
+<h2>3. 本アプリが扱う情報と保存場所</h2>
+<table>
+<thead><tr><th scope="col">情報</th><th scope="col">内容</th><th scope="col">保存場所</th></tr></thead>
+<tbody>
+<tr><td data-label="情報">動画の情報</td><td data-label="内容">動画のURLとID、タイトル、チャンネル名、サムネイル画像のURL、長さ</td><td data-label="保存場所">端末内、利用者のiCloud</td></tr>
+<tr><td data-label="情報">利用者が入力・作成した内容</td><td data-label="内容">ひとことメモ、時間付きメモ、タグ</td><td data-label="保存場所">端末内、利用者のiCloud</td></tr>
+<tr><td data-label="情報">視聴の記録</td><td data-label="内容">本アプリ内で再生した位置、視聴状態、追加・更新の日時</td><td data-label="保存場所">端末内、利用者のiCloud</td></tr>
+<tr><td data-label="情報">設定</td><td data-label="内容">AIタグ提案のオン・オフ</td><td data-label="保存場所">端末内</td></tr>
+<tr><td data-label="情報">購入の状態</td><td data-label="内容">購入済みかどうか</td><td data-label="保存場所">端末内</td></tr>
+</tbody>
+</table>
+<p>これらは、動画の一覧表示、検索、続きからの再生、メモの表示、タグの整理のためにだけ使います。</p>
+<p>本アプリは、YouTubeアカウントへのログインを求めず、アカウントの情報(視聴履歴、再生リスト、登録チャンネルなど)にはアクセスしません。</p>
+<h3>クリップボードと共有</h3>
+<ul>
+<li>動画の追加画面を開いたとき、入力欄が空であれば、クリップボードにWebのURLがありそうかを確認し、ある場合は内容を読み取ります(iOSが貼り付けの許可を確認することがあります)。YouTubeのURLの場合だけ入力欄に入れ、それ以外は保存も送信もしません。</li>
+<li>他のアプリの共有メニューから本アプリを選んだ場合は、共有された内容からYouTubeのURLを読み取ります。</li>
+</ul>
+<h2>4. 外部との通信</h2>
+<table>
+<thead><tr><th scope="col">通信先</th><th scope="col">タイミング</th><th scope="col">送られる情報</th></tr></thead>
+<tbody>
+<tr><td data-label="通信先">YouTube(動画情報の取得)</td><td data-label="タイミング">追加画面や共有画面でURLを指定したとき</td><td data-label="送られる情報">動画のURL、IPアドレスなど通信に必要な情報</td></tr>
+<tr><td data-label="通信先">YouTube(サムネイル画像)</td><td data-label="タイミング">一覧などで画像を表示するとき</td><td data-label="送られる情報">画像のURL、IPアドレスなど通信に必要な情報</td></tr>
+<tr><td data-label="通信先">YouTube(動画の再生)</td><td data-label="タイミング">動画の画面を開いたとき</td><td data-label="送られる情報">動画のID、本アプリを示す参照元、IPアドレス、端末や再生に関する情報など</td></tr>
+<tr><td data-label="通信先">Apple(iCloud)</td><td data-label="タイミング">同期するとき</td><td data-label="送られる情報">第3項の動画の情報、メモ、タグ、視聴の記録</td></tr>
+<tr><td data-label="通信先">Apple(App Store)</td><td data-label="タイミング">購入・復元・購入状態の確認をするとき</td><td data-label="送られる情報">購入に必要な情報(Appleアカウントに紐づきます)</td></tr>
+<tr><td data-label="通信先">Google(AdMob。iPhone・iPad版のみ)</td><td data-label="タイミング">広告を読み込み・表示するとき</td><td data-label="送られる情報">広告用の識別子(許可した場合)、IPアドレス、端末や広告の表示に関する情報など</td></tr>
+</tbody>
+</table>
+<h3>第三者が配信する内容とCookie</h3>
+<p>動画の再生画面には、YouTube(Google)が配信する内容が表示されます。広告が含まれることがあります。YouTube(Google)は、Cookieや同様の技術を使って、利用者の端末に情報を保存したり、端末の情報を読み取ったりすることがあります。扱いは Googleプライバシーポリシーに従います。</p>
+<p>「YouTubeで開く」などで本アプリの外のアプリやWebページを開いた後は、開いた先の規約とポリシーが適用されます。</p>
+<h2>5. iCloud同期</h2>
+<p>端末がiCloudにサインインしている場合、第3項の動画の情報、メモ、タグ、視聴の記録を、利用者本人のiCloud(CloudKitのプライベートデータベース)で同期します。開発者はこの内容を閲覧できません。同期は、端末の「設定」(Macは「システム設定」)アプリのiCloudでオフにできます。Appleによる扱いは、<a href="https://www.apple.com/jp/legal/privacy/">Appleのプライバシーポリシー</a>をご確認ください。</p>
+<h2>6. AIタグ提案</h2>
+<p>タグの候補は、動画のタイトルなどをもとに端末内で作ります。この処理のために情報を外部へ送ることはありません。本アプリの設定画面でオフにできます。</p>
+<h2>7. 広告と購入</h2>
+<h3>広告(iPhone・iPad版)</h3>
+<ul>
+<li>iPhone・iPad版では、Google AdMobによる全面広告を、動画の画面を閉じたときなどに表示します。広告の配信と効果の測定のために、Google(AdMob)が、広告用の識別子(IDFA)、IPアドレス、端末や広告の表示に関する情報などを取得することがあります。開発者はこれらの情報を受け取りません。</li>
+<li>広告を利用者の興味に合わせるには、iOSの「トラッキング」の許可が必要です。広告の準備のときにダイアログで確認します。許可しなくても、本アプリのすべての機能を使えます(広告は表示されますが、興味に合わせたものにはなりません)。許可は、端末の「設定」アプリの「プライバシーとセキュリティ」→「トラッキング」でいつでも変えられます。</li>
+<li>地域によっては、Googleの同意確認の画面が表示されることがあります。</li>
+<li>Googleによる情報の扱いは、<a href="https://policies.google.com/technologies/ads">Googleの広告に関するポリシー</a>をご確認ください。</li>
+<li>購入すると、広告は表示されません。Mac版に広告はありません。</li>
+</ul>
+<h3>アプリ内課金</h3>
+<ul>
+<li>買い切りの購入があります。購入すると、iPhone・iPad版の広告が非表示になり、Mac版の保存件数の上限(購入前は動画5件まで)がなくなります。</li>
+<li>購入の手続きと支払いはAppleが行います。開発者は、カード番号などの支払い情報を受け取りません。</li>
+<li>本アプリは、購入済みかどうかをAppleのサービスで確認し、その結果を端末内に保存します。購入は、Appleアカウントに紐づきます。「購入を復元」で、別の端末でも使えます。</li>
+</ul>
+<h2>8. 情報の第三者提供</h2>
+<p>開発者は利用者の情報を受け取らないため、第三者に提供・販売することはありません。外部に送られる情報は、第4項、第5項、第7項に記載したものです。広告のために、Google(AdMob)が第7項の情報を取得します。</p>
+<p>利用者が端末の設定で解析データの共有を許可している場合、Appleから開発者に、クラッシュの記録などが個人を特定しない形で提供されることがあります。不具合の修正にだけ使います。</p>
+<h2>9. 情報の削除</h2>
+<ul>
+<li>動画、メモ、タグは、本アプリ内で削除できます。動画を削除すると、その動画の時間付きメモも削除されます。iCloudで同期している場合は、削除も同期されます。</li>
+<li>本アプリを削除すると、端末内のデータは削除されます。iCloud上のデータは残ります。</li>
+<li>広告用の識別子の利用は、端末の「設定」アプリの「プライバシーとセキュリティ」→「トラッキング」で、本アプリの許可をオフにすると止められます。</li>
+<li>iCloud上のデータをまとめて削除するには、端末の「設定」(Macは「システム設定」)アプリで、ご自身の名前 → iCloud → ストレージの管理 から本アプリのデータを削除してください。</li>
+</ul>
+<h2>10. 改定</h2>
+<p>内容を変更する場合は、このページを更新し、制定日と改定日を記載します。重要な変更は、本アプリの更新情報などでお知らせします。</p>
+<h2>11. お問い合わせ</h2>
+<p>開発者：Yoshiyuki Uematsu<br>
+連絡先：cyoro01@gmail.com</p>
+</main>
+</body>
+</html>
